@@ -38,7 +38,7 @@
 		"@use-gesture/react": "^10.3.1",
 		"@vscode/codicons": "^0.0.36",
 		"@vscode/webview-ui-toolkit": "^1.4.0",
-		"axios": "^1.12.0",
+		"axios": "^1.16.0",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
 		"cmdk": "^1.0.0",
@@ -55,7 +55,7 @@
 		"knuth-shuffle-seeded": "^1.0.6",
 		"lru-cache": "^11.1.0",
 		"lucide-react": "^0.518.0",
-		"mermaid": "^11.4.1",
+		"mermaid": "^11.15.0",
 		"posthog-js": "^1.227.2",
 		"pretty-bytes": "^7.0.0",
 		"qrcode": "^1.5.4",
@@ -75,7 +75,7 @@
 		"remark-math": "^6.0.0",
 		"remove-markdown": "^0.6.0",
 		"seedrandom": "^3.0.5",
-		"shell-quote": "^1.8.2",
+		"shell-quote": "^1.8.4",
 		"shiki": "^3.2.1",
 		"source-map": "^0.7.4",
 		"stacktrace-js": "^2.0.2",
@@ -119,6 +119,6 @@
 		"ts-jest": "^29.2.5",
 		"typescript": "5.8.3",
 		"vite": "6.3.6",
-		"vitest": "^3.2.3"
+		"vitest": "^3.2.6"
 	}
 }
